@@ -1,0 +1,159 @@
+.centre-column {
+  width: 600px;
+  flex-shrink: 0;
+  min-height: 100vh;
+  border-left: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.feed-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.feed-tabs {
+  display: flex;
+  height: 56px;
+}
+
+.feed-tab {
+  flex: 1;
+  position: relative;
+  border: none;
+  background: transparent;
+  color: #536471;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.feed-tab:hover {
+  color: var(--text-ink);
+}
+
+.feed-tab.is-active {
+  color: var(--text-ink);  
+}
+
+.feed-tab.is-active {
+  border-bottom: 2px solid var(--text-ink);
+}
+
+.composer {
+  display: flex;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgb(236, 236, 236);
+}
+
+.composer-avatar,
+.post-avatar {
+  width: 45px;
+  height: 45px;
+}
+
+.composer-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.composer-input {
+  width: 100%;
+  border: none;
+  resize: none;
+  background: transparent;
+  color: var(--text-ink);
+  font-size: 18px;
+  line-height: 20px;
+  font-family: inherit;
+  outline: none;
+  padding-top: 10px;
+}
+
+.composer-submit {
+  width: 64px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 9999px;
+  background-color: var(--text-ink, #0f1419);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;  
+  margin-left: auto;
+}
+
+.post-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle, #eff3f4);
+}
+
+.post-card:hover {
+  background-color: rgba(15, 20, 25, 0.02);
+}
+
+.post-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.post-data {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+}
+
+.post-author {
+  font-weight: 700;
+  color: var(--text-ink, #0f1419);
+}
+
+.post-handle,
+.post-time {
+  color: #536471;
+}
+
+.post-text {
+  margin: 4px 0 10px;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--text-ink, #0f1419);
+  word-wrap: break-word;
+}
+
+.post-actions {
+  display: flex;
+  gap: 24px;
+}
+
+.post-action-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #536471;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.post-action-btn:hover {
+  color: var(--accent-blue, #1d9bf0);
+}
+
+@media (max-width: 680px) {
+  .centre-column {
+    width: 100%;
+    border-left: none;
+    border-right: none;
+    padding-bottom: 84px;
+  }
+}

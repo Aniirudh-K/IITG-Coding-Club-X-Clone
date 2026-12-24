@@ -1,0 +1,14 @@
+.three-column-layout {
+  display: flex;
+  margin: 0 auto;
+  max-width: 1280px;
+  min-height: 100vh;
+}
+
+@media (max-width: 680px) {
+  .three-column-layout {
+    flex-direction: column;
+  }
+}
+
+

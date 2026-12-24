@@ -1,0 +1,258 @@
+.left-column {
+  width: 256px;
+  height: 100vh;
+  flex-shrink: 0;
+  top: 0;
+  padding-left: 8px;
+  background-color: var(--bg-page);
+  position: sticky;
+}
+
+.left-sidebar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  padding-bottom: 12px;
+}
+
+.logo-wrap {
+  padding: 2px 0;
+}
+
+.logo-btn {
+  height: 50px;
+  width: 50px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logo-btn:hover {
+  background-color: rgba(15, 20, 25, 0.04);
+}
+
+.logo-img {
+  height: 30px;
+  width: 30px;
+  object-fit: contain;
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin: 2px 0 8px;
+  margin: auto;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px;
+  padding-right: 24px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: var(--text-ink);
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: rgba(15, 20, 25, 0.04);
+}
+
+.icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.nav-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.post-btn {
+  width: 95%;
+  height: 52px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 9999px;
+  background-color: var(--text-ink);
+  color: var(--bg-page);
+  font-size: 17px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.post-btn:hover {
+  background-color: #272c30;
+}
+
+.user-profile-wrap {
+  position: relative;
+  margin-top: auto;
+}
+
+.user-menu {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  margin-bottom: 8px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 6px;
+  z-index: 20;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #0f1419;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #f7f9f9;
+}
+
+.user-profile {
+  
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.user-profile:hover {
+  background-color: rgba(15, 20, 25, 0.04);
+}
+
+.user-avatar-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-right: auto;
+  flex-shrink: 0;
+}
+
+.user-data {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-handle {
+  font-size: 15px;
+  color: #536471;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-more-icon {
+  margin-left: auto;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 680px) {  
+  .left-column {
+    position: fixed;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    padding: 8px 12px;    
+    z-index: 20;
+  }
+
+  .left-sidebar-wrap {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 0;
+    height: auto;
+  }
+
+  .logo-wrap,
+  .user-profile,
+  .nav-label {
+    display: none;
+  }
+
+  .nav-bar {
+    flex-direction: row;
+    justify-content: space-around;
+    border: 2px solid var(--border-subtle);
+    border-radius: 9999px;      
+    padding: 4px 8px;
+  }
+
+  .nav-btn {
+    padding: 16px;
+  }
+
+  .post-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 85px;
+    width: 56px;
+    height: 56px;
+    margin-top: 0;
+    box-shadow: 0 2px 8px rgba(15, 20, 25, 0.25);
+  }
+}
+
