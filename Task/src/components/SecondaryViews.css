@@ -64,6 +64,13 @@
   margin-top: 25px;
 }
 
+.avatar-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 9999px;
+  padding: 4px;
+}
+
 .subtabs {
   display: flex;
   border-bottom: 1px solid var(--border-subtle); 

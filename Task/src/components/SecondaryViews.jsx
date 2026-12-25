@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./SecondaryViews.css";
+import avatarIcon from "../assets/profile-circle-icon.svg";
 
 function PostCard({ post, onSelectPost }) {
   return (
@@ -155,7 +156,7 @@ export function ProfileView({ user, posts = [] }) {
           {safeUser?.handle ? normalizedHandle : "@user"}
         </span>
       </header>
-
+      <span className="user-avatar"><img src={avatarIcon} className="avatar-icon" /></span>
       <div className="profile-card">
         <p className="profile-bio">{safeUser?.bio || "No bio added yet."}</p>
         <div className="profile-counts">
