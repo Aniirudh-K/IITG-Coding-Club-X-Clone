@@ -10,6 +10,7 @@ import {
   NotificationsView,
   BookmarksView,
   ProfileView,
+  GrokView,
 } from "./components/SecondaryViews";
 
 const API_URL = "http://localhost:5000/api";
@@ -110,7 +111,6 @@ export default function App() {
     }, 50);
   };
 
-
   const logout = () => {
     clearUserId();
     setUser(null);
@@ -150,6 +150,7 @@ export default function App() {
         />
       )}
       {activeTab === "notification" && <NotificationsView user={user} />}
+      {activeTab === "grok" && <GrokView />}
       {activeTab === "bookmarks" && (
         <BookmarksView
           posts={Array.isArray(posts) ? posts : []}

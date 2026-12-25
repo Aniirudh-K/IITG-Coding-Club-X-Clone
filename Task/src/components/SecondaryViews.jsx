@@ -79,6 +79,19 @@ export function NotificationsView({ user }) {
   );
 }
 
+export function GrokView() {
+  return (
+    <section className="secondary-view">
+      <header className="view-header">
+        <h2>Grok</h2>
+      </header>
+      <div className="view-content">
+        <p>Welcome to Grok!</p>
+      </div>
+    </section>
+  );
+}
+
 export function BookmarksView({ posts = [], userId, onSelectPost }) {
   const bookmarked = posts.filter(
     (p) => Array.isArray(p.bookmarks) && userId && p.bookmarks.includes(userId),
