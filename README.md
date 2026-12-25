@@ -18,14 +18,14 @@ A full-stack text-based X (Twitter) light-theme clone built with React + Vite, N
 ## Install & Run
 
 ### Backend
-bash `
+`bash 
 cd server
 npm install
 npm run seed
 npm run dev `
 
 ### Frontend
-bash ` 
+`bash 
 cd Task
 npm install
 npm run dev `
